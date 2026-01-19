@@ -1,0 +1,12 @@
+# Eclipse files
+.metadata/
+.settings/
+.project
+.classpath
+
+# Build folders
+bin/
+target/
+
+# Logs
+*.log
